@@ -1,0 +1,223 @@
+{
+  "corpus_size": 2190,
+  "reps": 10,
+  "attached_regression": {
+    "sast": [
+      [
+        "CWE-89",
+        59
+      ],
+      [
+        "CWE-89",
+        97
+      ]
+    ],
+    "pipeline": [
+      "vulnerable",
+      [
+        [
+          "CWE-89",
+          59
+        ],
+        [
+          "CWE-89",
+          97
+        ]
+      ]
+    ]
+  },
+  "zip_regression": {
+    "ok": 40,
+    "total": 40
+  },
+  "sast": {
+    "label": "SAST (seul)",
+    "stats": {
+      "CWE-79": {
+        "tp": 3840,
+        "paired": 3840,
+        "fp": 0,
+        "fn": 0
+      },
+      "CWE-89": {
+        "tp": 4110,
+        "paired": 4110,
+        "fp": 0,
+        "fn": 0
+      },
+      "CWE-78": {
+        "tp": 3600,
+        "paired": 3600,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    "size_stats": {
+      "short": {
+        "CWE-79": {
+          "tp": 1280,
+          "paired": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "CWE-89": {
+          "tp": 1370,
+          "paired": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "CWE-78": {
+          "tp": 1200,
+          "paired": 0,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "medium": {
+        "CWE-79": {
+          "tp": 1280,
+          "paired": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "CWE-89": {
+          "tp": 1370,
+          "paired": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "CWE-78": {
+          "tp": 1200,
+          "paired": 0,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "long": {
+        "CWE-79": {
+          "tp": 1280,
+          "paired": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "CWE-89": {
+          "tp": 1370,
+          "paired": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "CWE-78": {
+          "tp": 1200,
+          "paired": 0,
+          "fp": 0,
+          "fn": 0
+        }
+      }
+    },
+    "verdict": {
+      "ok": 2190,
+      "bad": 0,
+      "errors": []
+    },
+    "causes": {},
+    "fp_samples": {},
+    "failures": [],
+    "n_failures": 0,
+    "elapsed_s": 0.0
+  },
+  "pipeline": {
+    "label": "PIPELINE (SAST+ML)",
+    "stats": {
+      "CWE-79": {
+        "tp": 3840,
+        "paired": 3840,
+        "fp": 0,
+        "fn": 0
+      },
+      "CWE-89": {
+        "tp": 4110,
+        "paired": 4110,
+        "fp": 0,
+        "fn": 0
+      },
+      "CWE-78": {
+        "tp": 3600,
+        "paired": 3600,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    "size_stats": {
+      "short": {
+        "CWE-79": {
+          "tp": 1280,
+          "paired": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "CWE-89": {
+          "tp": 1370,
+          "paired": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "CWE-78": {
+          "tp": 1200,
+          "paired": 0,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "medium": {
+        "CWE-79": {
+          "tp": 1280,
+          "paired": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "CWE-89": {
+          "tp": 1370,
+          "paired": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "CWE-78": {
+          "tp": 1200,
+          "paired": 0,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "long": {
+        "CWE-79": {
+          "tp": 1280,
+          "paired": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "CWE-89": {
+          "tp": 1370,
+          "paired": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "CWE-78": {
+          "tp": 1200,
+          "paired": 0,
+          "fp": 0,
+          "fn": 0
+        }
+      }
+    },
+    "verdict": {
+      "ok": 2190,
+      "bad": 0,
+      "errors": []
+    },
+    "causes": {},
+    "fp_samples": {},
+    "failures": [],
+    "n_failures": 0,
+    "elapsed_s": 0.0
+  }
+}

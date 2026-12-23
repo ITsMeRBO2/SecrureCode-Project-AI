@@ -1,0 +1,378 @@
+{
+  "run_id": "batch-20261220-121250",
+  "evaluated_at": "2026-12-20T12:12:50.609026Z",
+  "sast": {
+    "n_files": 2400,
+    "elapsed_s": 36.36,
+    "crashes": 0,
+    "cwe": {
+      "CWE-89": {
+        "tp": 2585,
+        "fp": 0,
+        "fn": 0,
+        "P": 1.0,
+        "R": 1.0,
+        "F1": 1.0
+      },
+      "CWE-79": {
+        "tp": 2856,
+        "fp": 0,
+        "fn": 0,
+        "P": 1.0,
+        "R": 1.0,
+        "F1": 1.0
+      },
+      "CWE-78": {
+        "tp": 2684,
+        "fp": 0,
+        "fn": 0,
+        "P": 1.0,
+        "R": 1.0,
+        "F1": 1.0
+      }
+    },
+    "macro_f1": 1.0,
+    "scenario": {
+      "all_three": {
+        "tp": 1670,
+        "fp": 0,
+        "fn": 0,
+        "files": 300,
+        "file_ok": 300,
+        "P": 1.0,
+        "R": 1.0,
+        "F1": 1.0
+      },
+      "clean": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "files": 300,
+        "file_ok": 300,
+        "P": 1.0,
+        "R": 1.0,
+        "F1": 1.0
+      },
+      "single_78": {
+        "tp": 1065,
+        "fp": 0,
+        "fn": 0,
+        "files": 300,
+        "file_ok": 300,
+        "P": 1.0,
+        "R": 1.0,
+        "F1": 1.0
+      },
+      "single_79": {
+        "tp": 1106,
+        "fp": 0,
+        "fn": 0,
+        "files": 300,
+        "file_ok": 300,
+        "P": 1.0,
+        "R": 1.0,
+        "F1": 1.0
+      },
+      "single_89": {
+        "tp": 1034,
+        "fp": 0,
+        "fn": 0,
+        "files": 300,
+        "file_ok": 300,
+        "P": 1.0,
+        "R": 1.0,
+        "F1": 1.0
+      },
+      "two_79_78": {
+        "tp": 1130,
+        "fp": 0,
+        "fn": 0,
+        "files": 300,
+        "file_ok": 300,
+        "P": 1.0,
+        "R": 1.0,
+        "F1": 1.0
+      },
+      "two_89_78": {
+        "tp": 1016,
+        "fp": 0,
+        "fn": 0,
+        "files": 300,
+        "file_ok": 300,
+        "P": 1.0,
+        "R": 1.0,
+        "F1": 1.0
+      },
+      "two_89_79": {
+        "tp": 1104,
+        "fp": 0,
+        "fn": 0,
+        "files": 300,
+        "file_ok": 300,
+        "P": 1.0,
+        "R": 1.0,
+        "F1": 1.0
+      }
+    },
+    "size": {
+      "short": {
+        "tp": 2744,
+        "fp": 0,
+        "fn": 0,
+        "files": 800,
+        "file_ok": 800,
+        "P": 1.0,
+        "R": 1.0,
+        "F1": 1.0
+      },
+      "medium": {
+        "tp": 2639,
+        "fp": 0,
+        "fn": 0,
+        "files": 800,
+        "file_ok": 800,
+        "P": 1.0,
+        "R": 1.0,
+        "F1": 1.0
+      },
+      "long": {
+        "tp": 2742,
+        "fp": 0,
+        "fn": 0,
+        "files": 800,
+        "file_ok": 800,
+        "P": 1.0,
+        "R": 1.0,
+        "F1": 1.0
+      }
+    },
+    "causes": {},
+    "sample_failures": []
+  },
+  "pipeline": {
+    "n_files": 240,
+    "elapsed_s": 9.95,
+    "crashes": 0,
+    "cwe": {
+      "CWE-89": {
+        "tp": 243,
+        "fp": 0,
+        "fn": 0,
+        "P": 1.0,
+        "R": 1.0,
+        "F1": 1.0
+      },
+      "CWE-79": {
+        "tp": 281,
+        "fp": 0,
+        "fn": 0,
+        "P": 1.0,
+        "R": 1.0,
+        "F1": 1.0
+      },
+      "CWE-78": {
+        "tp": 267,
+        "fp": 0,
+        "fn": 0,
+        "P": 1.0,
+        "R": 1.0,
+        "F1": 1.0
+      }
+    },
+    "macro_f1": 1.0,
+    "scenario": {
+      "all_three": {
+        "tp": 163,
+        "fp": 0,
+        "fn": 0,
+        "files": 30,
+        "file_ok": 30,
+        "P": 1.0,
+        "R": 1.0,
+        "F1": 1.0
+      },
+      "clean": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "files": 30,
+        "file_ok": 30,
+        "P": 1.0,
+        "R": 1.0,
+        "F1": 1.0
+      },
+      "single_78": {
+        "tp": 107,
+        "fp": 0,
+        "fn": 0,
+        "files": 30,
+        "file_ok": 30,
+        "P": 1.0,
+        "R": 1.0,
+        "F1": 1.0
+      },
+      "single_79": {
+        "tp": 106,
+        "fp": 0,
+        "fn": 0,
+        "files": 30,
+        "file_ok": 30,
+        "P": 1.0,
+        "R": 1.0,
+        "F1": 1.0
+      },
+      "single_89": {
+        "tp": 100,
+        "fp": 0,
+        "fn": 0,
+        "files": 30,
+        "file_ok": 30,
+        "P": 1.0,
+        "R": 1.0,
+        "F1": 1.0
+      },
+      "two_79_78": {
+        "tp": 115,
+        "fp": 0,
+        "fn": 0,
+        "files": 30,
+        "file_ok": 30,
+        "P": 1.0,
+        "R": 1.0,
+        "F1": 1.0
+      },
+      "two_89_78": {
+        "tp": 90,
+        "fp": 0,
+        "fn": 0,
+        "files": 30,
+        "file_ok": 30,
+        "P": 1.0,
+        "R": 1.0,
+        "F1": 1.0
+      },
+      "two_89_79": {
+        "tp": 110,
+        "fp": 0,
+        "fn": 0,
+        "files": 30,
+        "file_ok": 30,
+        "P": 1.0,
+        "R": 1.0,
+        "F1": 1.0
+      }
+    },
+    "size": {
+      "short": {
+        "tp": 259,
+        "fp": 0,
+        "fn": 0,
+        "files": 80,
+        "file_ok": 80,
+        "P": 1.0,
+        "R": 1.0,
+        "F1": 1.0
+      },
+      "medium": {
+        "tp": 258,
+        "fp": 0,
+        "fn": 0,
+        "files": 80,
+        "file_ok": 80,
+        "P": 1.0,
+        "R": 1.0,
+        "F1": 1.0
+      },
+      "long": {
+        "tp": 274,
+        "fp": 0,
+        "fn": 0,
+        "files": 80,
+        "file_ok": 80,
+        "P": 1.0,
+        "R": 1.0,
+        "F1": 1.0
+      }
+    },
+    "causes": {},
+    "sample_failures": []
+  },
+  "zip": {
+    "pass": true,
+    "files": [
+      {
+        "file": "src/com/demo/SearchService.java",
+        "verdict": "clean",
+        "match": true,
+        "got": [],
+        "want": []
+      },
+      {
+        "file": "src/com/demo/UserServlet.java",
+        "verdict": "vulnerable",
+        "match": true,
+        "got": [
+          [
+            "CWE-79",
+            12,
+            "doGet"
+          ],
+          [
+            "CWE-89",
+            11,
+            "doGet"
+          ]
+        ],
+        "want": [
+          [
+            "CWE-79",
+            12,
+            "doGet"
+          ],
+          [
+            "CWE-89",
+            11,
+            "doGet"
+          ]
+        ]
+      },
+      {
+        "file": "src/com/demo/OpsService.java",
+        "verdict": "vulnerable",
+        "match": true,
+        "got": [
+          [
+            "CWE-78",
+            7,
+            "run"
+          ],
+          [
+            "CWE-78",
+            8,
+            "run"
+          ]
+        ],
+        "want": [
+          [
+            "CWE-78",
+            7,
+            "run"
+          ],
+          [
+            "CWE-78",
+            8,
+            "run"
+          ]
+        ]
+      },
+      {
+        "file": "src/com/demo/SafeService.java",
+        "verdict": "clean",
+        "match": true,
+        "got": [],
+        "want": []
+      }
+    ]
+  },
+  "llm": null
+}

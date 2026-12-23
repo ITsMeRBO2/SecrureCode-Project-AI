@@ -1,0 +1,188 @@
+{
+ "sources_collected": 25,
+ "failures": [],
+ "chunks": 598,
+ "per_cwe": {
+  "CWE-89": 215,
+  "CWE-79": 183,
+  "CWE-78": 159,
+  "general": 41
+ },
+ "source_list": [
+  {
+   "cwe": "CWE-89",
+   "source": "OWASP Cheat Sheet Series",
+   "url": "https://raw.githubusercontent.com/OWASP/CheatSheetSeries/master/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.md",
+   "type": "cheat_sheet",
+   "title": "SQL Injection Prevention Cheat Sheet"
+  },
+  {
+   "cwe": "CWE-89",
+   "source": "OWASP Cheat Sheet Series",
+   "url": "https://raw.githubusercontent.com/OWASP/CheatSheetSeries/master/cheatsheets/Query_Parameterization_Cheat_Sheet.md",
+   "type": "cheat_sheet",
+   "title": "Query Parameterization Cheat Sheet"
+  },
+  {
+   "cwe": "CWE-79",
+   "source": "OWASP Cheat Sheet Series",
+   "url": "https://raw.githubusercontent.com/OWASP/CheatSheetSeries/master/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.md",
+   "type": "cheat_sheet",
+   "title": "XSS (Cross Site Scripting) Prevention Cheat Sheet"
+  },
+  {
+   "cwe": "CWE-78",
+   "source": "OWASP Cheat Sheet Series",
+   "url": "https://raw.githubusercontent.com/OWASP/CheatSheetSeries/master/cheatsheets/OS_Command_Injection_Defense_Cheat_Sheet.md",
+   "type": "cheat_sheet",
+   "title": "OS Command Injection Defense Cheat Sheet"
+  },
+  {
+   "cwe": "general",
+   "source": "OWASP Cheat Sheet Series",
+   "url": "https://raw.githubusercontent.com/OWASP/CheatSheetSeries/master/cheatsheets/Injection_Prevention_Cheat_Sheet.md",
+   "type": "cheat_sheet",
+   "title": "Injection Prevention Cheat Sheet"
+  },
+  {
+   "cwe": "general",
+   "source": "OWASP Cheat Sheet Series",
+   "url": "https://raw.githubusercontent.com/OWASP/CheatSheetSeries/master/cheatsheets/Input_Validation_Cheat_Sheet.md",
+   "type": "cheat_sheet",
+   "title": "Input Validation Cheat Sheet"
+  },
+  {
+   "cwe": "general",
+   "source": "OWASP Top 10",
+   "url": "https://raw.githubusercontent.com/OWASP/Top10/master/2017/en/0xa1-injection.md",
+   "type": "standard",
+   "title": "A1:2017 – Injection"
+  },
+  {
+   "cwe": "CWE-79",
+   "source": "MITRE CWE",
+   "url": "https://cwe.mitre.org/data/definitions/79.html",
+   "type": "cwe",
+   "title": "CWE - CWE-79: Improper Neutralization of Input During Web Page Generation (5.1)"
+  },
+  {
+   "cwe": "CWE-89",
+   "source": "MITRE CWE",
+   "url": "https://cwe.mitre.org/data/definitions/89.html",
+   "type": "cwe",
+   "title": "CWE - CWE-89: Improper Neutralization of Special Elements used in an SQL Command (5.1)"
+  },
+  {
+   "cwe": "CWE-78",
+   "source": "MITRE CWE",
+   "url": "https://cwe.mitre.org/data/definitions/78.html",
+   "type": "cwe",
+   "title": "CWE - CWE-78: Improper Neutralization of Special Elements used in an OS Command (5.1)"
+  },
+  {
+   "cwe": "CWE-89",
+   "source": "SEI CERT Oracle Coding Standard",
+   "url": "https://cmu-sei.github.io/secure-coding-standards/sei-cert-oracle-coding-standard-for-java/rules/input-validation-and-data-sanitization-ids/ids00-j",
+   "type": "guide",
+   "title": "IDS00-J. Prevent SQL injection | CERT Secure Coding"
+  },
+  {
+   "cwe": "CWE-78",
+   "source": "SEI CERT Oracle Coding Standard",
+   "url": "https://cmu-sei.github.io/secure-coding-standards/sei-cert-oracle-coding-standard-for-java/rules/input-validation-and-data-sanitization-ids/ids07-j",
+   "type": "guide",
+   "title": "IDS07-J. Sanitize untrusted data passed to the Runtime.exec() method | CERT Secure Coding"
+  },
+  {
+   "cwe": "general",
+   "source": "Oracle Java SE Security Guide",
+   "url": "https://docs.oracle.com/en/java/javase/21/security/secure-coding-guidelines.html",
+   "type": "guide",
+   "title": "JDK 26 Documentation - Home"
+  },
+  {
+   "cwe": "CWE-89",
+   "source": "Oracle Java API (java.sql)",
+   "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.sql/java/sql/PreparedStatement.html",
+   "type": "library_doc",
+   "title": "PreparedStatement (Java SE 21 & JDK 21)"
+  },
+  {
+   "cwe": "CWE-78",
+   "source": "Oracle Java API (java.lang)",
+   "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/ProcessBuilder.html",
+   "type": "library_doc",
+   "title": "ProcessBuilder (Java SE 21 & JDK 21)"
+  },
+  {
+   "cwe": "CWE-79",
+   "source": "OWASP Java Encoder",
+   "url": "https://raw.githubusercontent.com/OWASP/owasp-java-encoder/main/README.md",
+   "type": "library_doc",
+   "title": "OWASP Java Encoder"
+  },
+  {
+   "cwe": "CWE-79",
+   "source": "Apache Commons Text",
+   "url": "https://commons.apache.org/proper/commons-text/javadocs/api-release/org/apache/commons/text/StringEscapeUtils.html",
+   "type": "library_doc",
+   "title": "StringEscapeUtils (Apache Commons Text 1.9 API)"
+  },
+  {
+   "cwe": "general",
+   "source": "NIST SAMATE/SARD",
+   "url": "https://samate.nist.gov/SARD",
+   "type": "dataset",
+   "title": "NIST Software Assurance Reference Dataset"
+  },
+  {
+   "cwe": "general",
+   "source": "OWASP Benchmark",
+   "url": "https://raw.githubusercontent.com/OWASP-Benchmark/BenchmarkJava/master/README.md",
+   "type": "dataset",
+   "title": "OWASP Benchmark Project (README)"
+  },
+  {
+   "cwe": "CWE-89",
+   "source": "PortSwigger Web Security Academy",
+   "url": "https://portswigger.net/web-security/sql-injection",
+   "type": "article",
+   "title": "What is SQL Injection? Tutorial & Examples | Web Security Academy"
+  },
+  {
+   "cwe": "CWE-79",
+   "source": "PortSwigger Web Security Academy",
+   "url": "https://portswigger.net/web-security/cross-site-scripting",
+   "type": "article",
+   "title": "What is cross-site scripting (XSS) and how to prevent it? | Web Security Academy"
+  },
+  {
+   "cwe": "CWE-78",
+   "source": "PortSwigger Web Security Academy",
+   "url": "https://portswigger.net/web-security/os-command-injection",
+   "type": "article",
+   "title": "What is OS command injection, and how to prevent it? | Web Security Academy"
+  },
+  {
+   "cwe": "CWE-89",
+   "source": "NVD (NIST)",
+   "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch=SQL%20injection%20Java&resultsPerPage=6",
+   "type": "cve",
+   "title": "CVE/NVD — SQL injection (Java)"
+  },
+  {
+   "cwe": "CWE-79",
+   "source": "NVD (NIST)",
+   "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch=cross-site%20scripting%20Java&resultsPerPage=6",
+   "type": "cve",
+   "title": "CVE/NVD — XSS (Java)"
+  },
+  {
+   "cwe": "CWE-78",
+   "source": "NVD (NIST)",
+   "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch=command%20injection%20Java&resultsPerPage=6",
+   "type": "cve",
+   "title": "CVE/NVD — OS command injection (Java)"
+  }
+ ]
+}
